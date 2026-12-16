@@ -4,6 +4,7 @@ Malta and Gozo's community for buying and selling second-hand items — 26,000+ 
 
 - **Facebook group:** https://facebook.com/groups/444388942403057/
 - **Landing page:** https://epicgrowth.github.io/Second-Hand-Malta-Gozo/
+- **Announcement and group rules:** [announcement-and-rules.md](announcement-and-rules.md)
 
 Private sellers post for free: include a price, your locality, and real photos, and mark items SOLD when they're gone.
 
